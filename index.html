@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Perfect Coaching Classes - Admission Form</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f4f4f9;
+      margin: 0;
+      padding: 0;
+    }
+    .container {
+      width: 80%;
+      margin: 40px auto;
+      background: #fff;
+      padding: 20px 30px;
+      border-radius: 8px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    }
+    h1, h2 {
+      text-align: center;
+      color: #333;
+    }
+    label {
+      display: block;
+      margin: 10px 0 5px;
+      font-weight: bold;
+    }
+    input, select {
+      width: 100%;
+      padding: 8px;
+      margin-bottom: 15px;
+      border: 1px solid #ccc;
+      border-radius: 4px;
+    }
+    .fees {
+      background: #e6f7ff;
+      padding: 10px;
+      border: 1px solid #99d6ff;
+      border-radius: 4px;
+      margin-bottom: 20px;
+      font-weight: bold;
+      color: #005580;
+    }
+    button {
+      background: #005580;
+      color: #fff;
+      padding: 10px 20px;
+      border: none;
+      border-radius: 4px;
+      cursor: pointer;
+      font-size: 16px;
+    }
+    button:hover {
+      background: #003d40;
+    }
+    .error {
+      color: red;
+      font-size: 14px;
+      margin-bottom: 10px;
+    }
+    .ads {
+      background: #fff3cd;
+      border: 1px solid #ffeeba;
+      padding: 15px;
+      margin-bottom: 20px;
+      border-radius: 6px;
+      text-align: center;
+      font-size: 18px;
+      font-weight: bold;
+      color: #856404;
+    }
+    .faculty-section {
+      margin: 30px 0;
+    }
+    .faculty-grid {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-around;
+      gap: 20px;
+    }
+    .faculty-card {
+      width: 220px;
+      background: #e8f5e9;
+      border: 1px solid #c8e6c9;
+      border-radius: 8px;
+      text-align: center;
+      padding: 15px;
+      box-shadow: 0 0 5px rgba(0,0,0,0.1);
+    }
+    .faculty-card img {
+      width: 100%;
+      height: 220px;
+      object-fit: cover;
+      border-radius: 6px;
+    }
+    .faculty-card h3 {
+      color: #2e7d32;
+      margin: 10px 0 5px;
+    }
+    .faculty-card p {
+      font-size: 14px;
+      color: #333;
+    }
+    .testimonials {
+      background: #f0f8ff;
+      border: 1px solid #b3e0ff;
+      padding: 20px;
+      border-radius: 8px;
+      margin: 30px 0;
+    }
+    .testimonial {
+      margin-bottom: 15px;
+      font-style: italic;
+      color: #333;
+    }
+    .testimonial strong {
+      display: block;
+      margin-top: 5px;
+      color: #005580;
+    }
+    footer {
+      background: #005580;
+      color: #fff;
+      text-align: center;
+      padding: 20px;
+      border-radius: 0 0 8px 8px;
+    }
+    footer p {
+      margin: 5px 0;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>Perfect Coaching Classes - Admission Form</h1>
+
+    <!-- Advertisement Section -->
+    <div class="ads">
+      🎯 Best Results Since 2022!  
+      Our students consistently achieve top ranks in  MPBOARD ,JEE & NEET.
+    </div>
+
+    <!-- Faculty Section -->
+    <div class="faculty-section">
+      <h2>Our Expert Faculty</h2>
+      <div class="faculty-grid">
+        <div class="faculty-card">
+          <img src="anik.jpg" alt="Dr. Ramesh Kumar">
+          <h3>Dr. Ramesh Kumar</h3>
+          <p>Physics Faculty<br>10+ years experience, IIT alumnus</p>
+        </div>
+        <div class="faculty-card">
+          <img src="ramesh.jpg" alt="Prof. Neha Sharma">
+          <h3>Prof. Neha Sharma</h3>
+          <p>Chemistry Faculty<br>M.Sc., Gold Medalist</p>
+        </div>
+        <div class="faculty-card">
+          <img src="ankit.jpeg" alt="Mr. Anil Verma">
+          <h3>Mr. Anil Verma</h3>
+          <p>Mathematics Faculty<br>Ex-FIITJEE Faculty</p>
+        </div>
+        <div class="faculty-card">
+          <img src="ramesh.jpg" alt="Dr. Priya Singh">
+          <h3>Dr. Priya Singh</h3>
+          <p>Biology Faculty<br>Ph.D., Medical Sciences</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Student Testimonials -->
+    <div class="testimonials">
+      <h2>Student Testimonials</h2>
+      <div class="testimonial">
+        “Perfect Coaching Classes helped me achieve my dream of cracking JEE Main with flying colors. The faculty is amazing and supportive!”
+        <strong>— Rahul Mehta, AIR 245 (JEE 2024)</strong>
+      </div>
+      <div class="testimonial">
+        “The personalized guidance and doubt-solving sessions made NEET preparation stress-free. Highly recommended!”
+        <strong>— Priya Gupta, NEET Topper 2023</strong>
+      </div>
+      <div class="testimonial">
+        “I improved my concepts and confidence tremendously. The mock tests were exactly like the real exam.”
+        <strong>— Aman Sharma, JEE Advanced 2025</strong>
+      </div>
+    </div>
+
+    <!-- Admission Form -->
+    <form id="admissionForm">
+      <div id="errorMessages" class="error"></div>
+
+      <label for="name">Student Name:</label>
+      <input type="text" id="name" name="name" required>
+
+      <label for="class">Class:</label>
+      <input type="text" id="class" name="class" placeholder="e.g. 11th, 12th" required>
+
+      <label for="percentage">Class Percentage:</label>
+      <input type="number" id="percentage" name="percentage" min="0" max="100" required>
+
+      <label for="target">Target Exam:</label>
+      <select id="target" name="target" required>
+        <option value="">--Select--</option>
+        <option value="jee">JEE</option>
+        <option value="neet">NEET</option>
+      </select>
+
+      <div class="fees">
+        Entry Fees: ₹1000
+      </div>
+
+      <label for="payment">Upload Payment Screenshot:</label>
+      <input type="file" id="payment" name="payment" accept="image/*" required>
+
+      <button type="submit">Submit Registration</button>
+    </form>
+  </div>
+
+  <!-- Contact Info Footer -->
+  <footer>
+    <h2>Contact Us</h2>
+    <p>📍 Address: Near shiv beilding, padliya mata, Madhya Pradesh</p>
+    <p>📞 Phone: <a href="tel:+917089593003" style="color:white;">+91 7089593003</a></p>
+    <p>📧 Email: <a href="mailto:perfectcoachingclasses@gmail.com" style="color:white;">perfectcoachingclasses@gmail.com</a></p>
+    <p>Follow us on Instagram & Facebook for updates!</p>
+     <p>Instagram :<a href="https://www.instagram.com/_aniket_fuleriya_/"  style="color: #e8f5e9;"> <img width="20" src="image.png" class="instagram"  >  @aniket_fuleriya</a></p>
+   
+
+  </footer>
+
+  <script>
+    document.getElementById("admissionForm").addEventListener("submit", function(event) {
+      let errors = [];
+      let name = document.getElementById("name").value.trim();
